@@ -4,14 +4,14 @@
     "slug": "ceu-da-palavra",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "splash": { "image": "./assets/splash-icon.png", "resizeMode": "contain", "backgroundColor": "#0B4F9E" },
     "android": {
       "package": "com.francis.ceudapalavra",
-      "versionCode": 1
+      "versionCode": 1,
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0B4F9E" }
     },
-    "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.francis.ceudapalavra"
-    }
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.francis.ceudapalavra" }
   }
 }
