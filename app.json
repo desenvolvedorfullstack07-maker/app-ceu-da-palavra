@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Céu da Palavra",
+    "slug": "ceu-da-palavra",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.francis.ceudapalavra",
+      "versionCode": 1
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.francis.ceudapalavra"
+    }
+  }
+}
